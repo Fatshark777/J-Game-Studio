@@ -1,2 +1,1 @@
-# J-Game-Studio
-
+# J-Game Studio
